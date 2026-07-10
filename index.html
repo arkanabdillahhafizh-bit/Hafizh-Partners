@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hafizh & Partners - Firma Hukum Premium dan Terpercaya">
+  <title>Hafizh & Partners | Law Firm</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">HAFIZH <span>&amp;</span> PARTNERS</a>
+      
+      <div class="nav-links">
+        <a href="#expertise" data-i18n="nav_expertise">Keahlian</a>
+        <a href="#people" data-i18n="nav_people">Tim Kami</a>
+        <a href="#viewpoints" data-i18n="nav_viewpoints">Sudut Pandang</a>
+        <a href="#news" data-i18n="nav_news">Berita</a>
+        <a href="#contact" data-i18n="nav_contact">Hubungi Kami</a>
+        <button id="langToggle" class="bilingual-toggle">EN</button>
+      </div>
+
+      <div class="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1 data-i18n="hero_title">Advokasi Berintegritas, Solusi Hukum Tepercaya.</h1>
+      <p data-i18n="hero_subtitle">Firma hukum korporasi papan atas yang didedikasikan untuk keunggulan, memberikan solusi strategis untuk tantangan bisnis paling kompleks Anda.</p>
+      <button class="btn btn-primary" data-i18n="hero_btn" onclick="document.getElementById('contact').scrollIntoView();">Jadwalkan Konsultasi</button>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section class="section" id="expertise">
+    <div class="container">
+      <h2 class="section-title" data-i18n="expertise_title">Bidang Keahlian</h2>
+      <div class="expertise-grid">
+        <div class="expertise-item">
+          <h3>Corporate & M&A</h3>
+          <p>Pendampingan hukum strategis untuk merger, akuisisi, dan restrukturisasi perusahaan multinasional.</p>
+        </div>
+        <div class="expertise-item">
+          <h3>Banking & Finance</h3>
+          <p>Navigasi regulasi keuangan yang kompleks dan penyelesaian transaksi perbankan bernilai tinggi.</p>
+        </div>
+        <div class="expertise-item">
+          <h3>Dispute Resolution</h3>
+          <p>Litigasi komersial dan arbitrase internasional dengan rekam jejak kemenangan yang luar biasa.</p>
+        </div>
+        <div class="expertise-item">
+          <h3>Intellectual Property</h3>
+          <p>Perlindungan aset tak berwujud, pendaftaran paten, merek, dan penyelesaian sengketa HAKI.</p>
+        </div>
+        <div class="expertise-item">
+          <h3>Capital Markets</h3>
+          <p>Saran hukum terdepan untuk penawaran umum perdana (IPO) dan penerbitan obligasi.</p>
+        </div>
+        <div class="expertise-item">
+          <h3>Real Estate & Property</h3>
+          <p>Layanan hukum properti menyeluruh untuk akuisisi, pengembangan, dan manajemen aset tanah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEOPLE -->
+  <section class="section" id="people" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <h2 class="section-title" data-i18n="people_title">Tim Pengacara Kami</h2>
+      
+      <div class="people-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="partner">Partner</button>
+        <button class="filter-btn" data-filter="associate">Associate</button>
+        <button class="filter-btn" data-filter="counsel">Of Counsel</button>
+      </div>
+
+      <div class="people-grid">
+        <!-- Person 1 -->
+        <div class="person-card" data-category="partner" 
+             data-bio="Berpengalaman lebih dari 15 tahun dalam memimpin transaksi korporasi kompleks, restrukturisasi, dan penyelesaian sengketa komersial skala nasional maupun internasional." 
+             data-education="LL.M. (Master of Laws) - Harvard Law School;S.H. (Sarjana Hukum) - Universitas Indonesia" 
+             data-specialization="Corporate & M&A;Banking & Finance;International Arbitration">
+          <div class="person-img">
+            <img src="assets/img/hafizh.jpg" alt="Hafizh Arkan Abdillah">
+          </div>
+          <h3>Hafizh Arkan Abdillah, S.H., LL.M.</h3>
+          <p>Managing Partner</p>
+        </div>
+        <!-- Person 2 -->
+        <div class="person-card" data-category="partner" 
+             data-bio="Spesialis dalam regulasi pasar modal dan kepatuhan hukum perusahaan. Telah mendampingi puluhan perusahaan dalam proses IPO dan penawaran umum obligasi." 
+             data-education="M.H. (Magister Hukum) - Universitas Airlangga;S.H. (Sarjana Hukum) - Universitas Gadjah Mada" 
+             data-specialization="Capital Markets;Corporate Compliance;Tax Law">
+          <div class="person-img">
+            <img src="assets/img/anisa.jpg" alt="Anisa Quratul Ayuni">
+          </div>
+          <h3>Anisa Quratul Ayuni, S.H., M.H.</h3>
+          <p>Senior Partner</p>
+        </div>
+        <!-- Person 3 -->
+        <div class="person-card" data-category="partner" 
+             data-bio="Ahli dalam transaksi real estate, agraria, dan hukum kenotariatan. Menangani akuisisi lahan skala besar untuk proyek infrastruktur nasional." 
+             data-education="M.Kn. (Magister Kenotariatan) - Universitas Indonesia;S.H. (Sarjana Hukum) - Universitas Padjadjaran" 
+             data-specialization="Real Estate & Property;Agrarian Law;Notarial Services">
+          <div class="person-img">
+            <img src="assets/img/askar.jpg" alt="Askar Fathi Amrullah">
+          </div>
+          <h3>Askar Fathi Amrullah, S.H., M.Kn.</h3>
+          <p>Partner</p>
+        </div>
+        <!-- Person 4 -->
+        <div class="person-card" data-category="associate" 
+             data-bio="Berfokus pada litigasi komersial, hukum ketenagakerjaan, dan penyelesaian perselisihan hubungan industrial di Pengadilan Hubungan Industrial." 
+             data-education="S.H. (Sarjana Hukum) - Universitas Diponegoro" 
+             data-specialization="Dispute Resolution;Employment Law;Commercial Litigation">
+          <div class="person-img">
+            <img src="assets/img/badruzzaman.jpg" alt="M. Badruzzaman">
+          </div>
+          <h3>M. Badruzzaman, S.H.</h3>
+          <p>Senior Associate</p>
+        </div>
+        <!-- Person 5 -->
+        <div class="person-card" data-category="associate" 
+             data-bio="Mengkhususkan diri pada perlindungan hak kekayaan intelektual (HAKI), privasi data pribadi, dan regulasi hukum teknologi/e-commerce." 
+             data-education="S.H. (Sarjana Hukum) - Universitas Sebelas Maret" 
+             data-specialization="Intellectual Property;Privacy & Data Protection;Tech Law">
+          <div class="person-img">
+            <img src="assets/img/anita.jpg" alt="Anita Nurgilang">
+          </div>
+          <h3>Anita Nurgilang, S.H.</h3>
+          <p>Associate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL FOR ATTORNEY -->
+  <div class="modal-overlay" id="attorneyModal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="modal-body">
+        <div class="modal-img">
+          <img id="modalImg" src="" alt="Attorney">
+        </div>
+        <div class="modal-info">
+          <h2 id="modalName">Nama Pengacara</h2>
+          <p class="role" id="modalRole">Posisi</p>
+          <p id="modalBio">Biografi pengacara.</p>
+          
+          <h4 data-i18n="education_heading">Pendidikan</h4>
+          <ul id="modalEdu">
+            <li>Pendidikan</li>
+          </ul>
+
+          <h4 data-i18n="specialization_heading">Spesialisasi</h4>
+          <ul id="modalSpec">
+            <li>Spesialisasi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEWPOINTS -->
+  <section class="section" id="viewpoints">
+    <div class="container">
+      <h2 class="section-title" data-i18n="nav_viewpoints">Sudut Pandang</h2>
+      <div class="viewpoints-grid">
+        <div class="article-card">
+          <div class="article-meta">Artikel Hukum • 15 Juni 2026</div>
+          <h3>Dampak Undang-Undang Perlindungan Data Pribadi pada Startup Tech</h3>
+          <p>Analisis mendalam mengenai kewajiban kepatuhan bagi perusahaan teknologi di bawah rezim UU PDP yang baru di Indonesia.</p>
+          <a href="#" class="read-more">Baca Selengkapnya</a>
+        </div>
+        <div class="article-card">
+          <div class="article-meta">Studi Kasus • 02 Juni 2026</div>
+          <h3>Akuisisi Lintas Negara: Navigasi Kompleksitas Hukum</h3>
+          <p>Bagaimana tim ahli M&A kami berhasil menstrukturisasi transaksi akuisisi senilai 2 Triliun Rupiah di sektor energi terbarukan.</p>
+          <a href="#" class="read-more">Baca Selengkapnya</a>
+        </div>
+        <div class="article-card">
+          <div class="article-meta">Publikasi • 20 Mei 2026</div>
+          <h3>Panduan Berinvestasi di IKN (Ibu Kota Nusantara)</h3>
+          <p>Insentif pajak dan panduan regulasi bagi investor asing yang berencana menanamkan modal di Ibu Kota baru.</p>
+          <a href="#" class="read-more">Baca Selengkapnya</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & CASE INTAKE -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-i18n="nav_contact">Hubungi Kami</h2>
+      <div class="contact-container">
+        
+        <div class="contact-info">
+          <h3>Kantor Utama</h3>
+          <p><strong>Jakarta</strong><br>
+          Gedung Equity Tower, Lt. 35<br>
+          SCBD Lot 9, Jl. Jend. Sudirman Kav. 52-53<br>
+          Jakarta Selatan 12190, Indonesia</p>
+          <br>
+          <p><strong>T:</strong> +62 21 555 1234<br>
+          <strong>E:</strong> info@hafizhpartners.id</p>
+        </div>
+
+        <!-- Interactive Case Intake Guide -->
+        <div class="case-intake-form">
+          <h3 style="font-family: var(--font-heading); margin-bottom: 2rem; color: var(--accent-navy);" data-i18n="contact_title">Asisten Konsultasi Mandiri</h3>
+          
+          <form id="intakeForm">
+            <!-- Step 1 -->
+            <div class="intake-step active" id="step1">
+              <h4 style="margin-bottom: 1.5rem; color: var(--accent-gold);" data-i18n="intake_step1_title">Langkah 1: Identifikasi Kebutuhan Anda</h4>
+              <div class="form-group">
+                <label>Kategori Masalah Hukum</label>
+                <select class="form-control" required>
+                  <option value="">-- Pilih Kategori --</option>
+                  <option value="corporate">Hukum Perusahaan (Corporate)</option>
+                  <option value="litigation">Penyelesaian Sengketa (Litigation)</option>
+                  <option value="ip">Kekayaan Intelektual</option>
+                  <option value="property">Properti / Real Estate</option>
+                  <option value="other">Lainnya</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Status Anda</label>
+                <select class="form-control" required>
+                  <option value="">-- Pilih Status --</option>
+                  <option value="company">Perwakilan Perusahaan</option>
+                  <option value="individual">Individu</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="intake-step" id="step2">
+              <h4 style="margin-bottom: 1.5rem; color: var(--accent-gold);">Langkah 2: Detail Informasi</h4>
+              <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+              </div>
+              <div class="form-group">
+                <label>Alamat Email Kantor/Pribadi</label>
+                <input type="email" class="form-control" placeholder="email@contoh.com" required>
+              </div>
+              <div class="form-group">
+                <label>Nomor Telepon</label>
+                <input type="tel" class="form-control" placeholder="+62 812..." required>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="intake-step" id="step3">
+              <h4 style="margin-bottom: 1.5rem; color: var(--accent-gold);">Langkah 3: Ringkasan Kasus</h4>
+              <div class="form-group">
+                <label>Jelaskan secara singkat kebutuhan Anda</label>
+                <textarea class="form-control" rows="4" placeholder="Deskripsi singkat..." required></textarea>
+              </div>
+            </div>
+
+            <div class="wizard-nav">
+              <button type="button" class="btn" id="btnPrevStep" style="display: none;">← Kembali</button>
+              <button type="button" class="btn btn-primary" id="btnNextStep" data-i18n="intake_btn_next">Selanjutnya →</button>
+              <button type="submit" class="btn btn-primary" id="btnSubmitIntake" style="display: none;" data-i18n="intake_btn_submit">Kirim Permintaan</button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Hafizh & Partners</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; margin-bottom: 1rem;">Firma Hukum Korporasi Terkemuka di Indonesia.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#expertise">Keahlian</a></li>
+            <li><a href="#people">Tim Kami</a></li>
+            <li><a href="#viewpoints">Sudut Pandang</a></li>
+            <li><a href="#contact">Hubungi Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Disclaimer</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hafizh & Partners. Hak Cipta Dilindungi Undang-Undang.</p>
+        <p>Strategic Alliance with Global Law Network</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
